@@ -2,7 +2,7 @@
 
 LINE = (
     "Read the file before you rewrite it, quote the error before you fix it, "
-    "and leave every repo cleaner than the prompt found it."
+    "and leave every repo cleaner than you found it."
 )
 
 if __name__ == "__main__":
